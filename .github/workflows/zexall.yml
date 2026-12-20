@@ -1,14 +1,9 @@
 name: ZEXALL
 
 on:
+  # No paths filter: ZEXDOC is a required check, so it must report on every PR.
   pull_request:
     branches: [main]
-    paths:
-      - '**.go'
-      - 'go.mod'
-      - 'go.sum'
-      - 'testdata/*.com'
-      - '.github/workflows/zexall.yml'
   push:
     branches: [main]
     paths:

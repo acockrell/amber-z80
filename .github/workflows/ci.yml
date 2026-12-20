@@ -10,15 +10,9 @@ on:
       - '.golangci.yml'
       - 'Makefile'
       - '.github/workflows/ci.yml'
+  # No paths filter: test and lint are required checks, so they must report on every PR.
   pull_request:
     branches: [main]
-    paths:
-      - '**.go'
-      - 'go.mod'
-      - 'go.sum'
-      - '.golangci.yml'
-      - 'Makefile'
-      - '.github/workflows/ci.yml'
 
 permissions:
   contents: read
